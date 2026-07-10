@@ -1,73 +1,141 @@
-# React + TypeScript + Vite
+# 🚌 Smart Yatra – Intelligent Public Transportation Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Smart Yatra is a modern web application designed to simplify public transportation by providing real-time travel assistance, route information, digital bus services, emergency support, and trip planning in a single platform.
 
-Currently, two official plugins are available:
+The project aims to make public transportation more accessible, efficient, and user-friendly through an interactive interface and smart travel features.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://smart-yatra-official.netlify.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📌 Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- 🚌 Real-Time Bus Status
+- 🗺️ Interactive Maps
+- 🎫 Digital Bus Pass
+- 🚍 College Bus Information
+- 🌍 National Trip Planning
+- 🚆 Train & Flight Information
+- 🚨 SOS Emergency Support
+- 📝 Complaint Management
+- 🔐 User Authentication
+- 📱 Responsive User Interface
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠 Tech Stack
+
+### Frontend
+
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router DOM
+
+### Maps & Location
+
+- React Leaflet
+- Leaflet
+- Google Maps API
+
+### Backend & Database
+
+- Firebase Authentication
+- Firebase Firestore
+
+### UI Libraries
+
+- Framer Motion
+- Lucide React
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── components/
+├── pages/
+├── assets/
+├── lib/
+│
+├── App.tsx
+├── main.tsx
+└── index.css
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚙️ Installation
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Move into the project
+
+cd Smart-Yatra
 ```
+
+Install dependencies
+
+npm install
+```
+
+Run the development server
+
+npm run dev
+```
+
+Build for production
+
+
+npm run build
+```
+
+---
+
+## 📸 Project Modules
+
+- Home
+- Authentication
+- Bus Status
+- College Bus
+- State Bus
+- National Trip
+- Trains & Flights
+- Bus Pass
+- SOS
+- Complaints
+
+---
+
+## 🎯 Objective
+
+The objective of Smart Yatra is to provide a centralized transportation platform where users can access travel information, bus services, emergency assistance, and trip planning through a simple and responsive web application.
+
+---
+
+## 💡 Future Improvements
+
+- Live GPS Bus Tracking
+- AI Route Recommendation
+- Online Ticket Booking
+- Digital Payments
+- Push Notifications
+- Voice Assistant
+- Multi-language Support
+
+---
+
+## 👨‍💻 Developed By
+
+**Jalaganika Yarramsetti**
+
+GitHub:
+https://github.com/24A31A0539
+
+LinkedIn:
+https://www.linkedin.com/in/jalaganika-yarramsetti-ba506632b
